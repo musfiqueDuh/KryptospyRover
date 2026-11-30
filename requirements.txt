@@ -1,0 +1,2 @@
+# Original dependency; exact historical version unknown.
+RPi.GPIO
